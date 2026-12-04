@@ -5,5 +5,5 @@ mobile game. It is a static site hosted with GitHub Pages.
 
 Published site: https://lakshmansah368-cell.github.io/ludo-royale-privacy/
 
-The site is deployed automatically from the `main` branch by the workflow in
-`.github/workflows/pages.yml`.
+GitHub Pages publishes the site from the root of the `main` branch. To update
+the published policy, edit `index.html` and push the change to `main`.
